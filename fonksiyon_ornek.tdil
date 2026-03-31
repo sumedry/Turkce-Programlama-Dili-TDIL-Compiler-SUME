@@ -1,0 +1,8 @@
+islem Topla(sayi a, sayi b)
+    sayi sonuc = a + b
+    dondur sonuc
+son
+
+sayi x = Topla(15, 25)
+yaz x
+bitir

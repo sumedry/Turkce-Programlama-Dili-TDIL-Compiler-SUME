@@ -1,0 +1,13 @@
+sayi urunFiyati = 100
+sayi kdvOrani = 20
+
+yaz "KDV haric fiyat:"
+yaz urunFiyati
+
+sayi kdvTutari = (urunFiyati * kdvOrani) / 100
+sayi toplamFiyat = urunFiyati + kdvTutari
+
+yaz "KDV dahil fiyat:"
+yaz toplamFiyat
+
+bitir

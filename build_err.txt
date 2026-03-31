@@ -1,0 +1,6 @@
+[1/1] Linking CXX executable bin\SUME.exe
+FAILED: [code=1] bin/SUME.exe 
+C:\WINDOWS\system32\cmd.exe /C "cd . && C:\msys64\mingw64\bin\c++.exe  -mwindows CMakeFiles/SUME.dir/src/main.cpp.obj CMakeFiles/SUME.dir/src/MainFrame.cpp.obj CMakeFiles/SUME.dir/src/sume.rc.obj -o bin\SUME.exe -Wl,--out-implib,libSUME.dll.a -Wl,--major-image-version,0,--minor-image-version,0  -LC:/msys64/mingw64/lib  -lwx_mswu_core-3.2  -lwx_baseu-3.2  -lwx_mswu_aui-3.2  -lwx_mswu_stc-3.2  -lkernel32 -luser32 -lgdi32 -lwinspool -lshell32 -lole32 -loleaut32 -luuid -lcomdlg32 -ladvapi32 && cd ."
+C:/msys64/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/15.2.0/../../../../x86_64-w64-mingw32/bin/ld.exe: cannot open output file bin\SUME.exe: Permission denied
+collect2.exe: error: ld returned 1 exit status
+ninja: build stopped: subcommand failed.

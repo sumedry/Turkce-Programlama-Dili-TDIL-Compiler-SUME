@@ -1,0 +1,7 @@
+[1/4] Building CXX object CMakeFiles/MyTurkishIDE.dir/src/MainFrame.cpp.obj
+FAILED: [code=1] CMakeFiles/MyTurkishIDE.dir/src/MainFrame.cpp.obj 
+C:\msys64\mingw64\bin\c++.exe -DWXUSINGDLL -D__WXMSW__ -IC:/Users/Sümeyye/OneDrive/Ekler/Masaüstü/compiler/src -isystem C:/msys64/mingw64/lib/wx/include/msw-unicode-3.2 -isystem C:/msys64/mingw64/include/wx-3.2 -std=gnu++17 -MD -MT CMakeFiles/MyTurkishIDE.dir/src/MainFrame.cpp.obj -MF CMakeFiles\MyTurkishIDE.dir\src\MainFrame.cpp.obj.d -o CMakeFiles/MyTurkishIDE.dir/src/MainFrame.cpp.obj -c C:/Users/Sümeyye/OneDrive/Ekler/Masaüstü/compiler/src/MainFrame.cpp
+[2/4] Building CXX object CMakeFiles/tdilc.dir/src/tdilc.cpp.obj
+FAILED: [code=1] CMakeFiles/tdilc.dir/src/tdilc.cpp.obj 
+C:\msys64\mingw64\bin\c++.exe -DWXUSINGDLL -D__WXMSW__ -isystem C:/msys64/mingw64/lib/wx/include/msw-unicode-3.2 -isystem C:/msys64/mingw64/include/wx-3.2 -std=gnu++17 -MD -MT CMakeFiles/tdilc.dir/src/tdilc.cpp.obj -MF CMakeFiles\tdilc.dir\src\tdilc.cpp.obj.d -o CMakeFiles/tdilc.dir/src/tdilc.cpp.obj -c C:/Users/Sümeyye/OneDrive/Ekler/Masaüstü/compiler/src/tdilc.cpp
+ninja: build stopped: subcommand failed.

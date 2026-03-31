@@ -1,0 +1,15 @@
+-- The CXX compiler identification is GNU 15.2.0
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: C:/msys64/mingw64/bin/c++.exe - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Found wxWidgets: -LC:/msys64/mingw64/lib;;-lwx_mswu_core-3.2;-lwx_baseu-3.2;-lwx_mswu_aui-3.2;-lwx_mswu_stc-3.2 (found version "3.2.9")
+-- Configuring done (6.2s)
+-- Generating done (0.0s)
+-- Build files have been written to: C:/Users/Sümeyye/OneDrive/Ekler/Masaüstü/compiler/build
+[1/5] Building CXX object CMakeFiles/tdilc.dir/src/tdilc.cpp.obj
+[2/5] Linking CXX executable bin\tdilc.exe
+[3/5] Building CXX object CMakeFiles/SUME.dir/src/main.cpp.obj
+[4/5] Building CXX object CMakeFiles/SUME.dir/src/MainFrame.cpp.obj
+[5/5] Linking CXX executable bin\SUME.exe

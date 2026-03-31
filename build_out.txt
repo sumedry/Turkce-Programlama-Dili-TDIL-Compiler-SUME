@@ -1,0 +1,17 @@
+-- The CXX compiler identification is GNU 15.2.0
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: C:/msys64/mingw64/bin/c++.exe - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+CMake Error at C:/msys64/mingw64/share/cmake/Modules/FindwxWidgets.cmake:378 (message):
+  wxWidgets wx/version.h file not found in
+  C:/Users/S├╝meyye/Downloads/PortableGit/mingw64/lib/wx/include/msw-unicode-3.2;C:/Users/S├╝meyye/Downloads/PortableGit/mingw64/include/wx-3.2.
+Call Stack (most recent call first):
+  C:/msys64/mingw64/share/cmake/Modules/FindwxWidgets.cmake:1157 (wx_extract_version)
+  CMakeLists.txt:11 (find_package)
+
+
+-- Configuring incomplete, errors occurred!
+mingw32-make: Makefile: No such file or directory
+mingw32-make: *** No rule to make target 'Makefile'.  Stop.

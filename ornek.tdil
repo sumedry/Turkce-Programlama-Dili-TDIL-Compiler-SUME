@@ -1,0 +1,18 @@
+sayi x = 5
+sayi y = 10
+sayi toplam = x + y
+
+yaz "Toplam hesabi:"
+yaz toplam
+
+eger toplam > 10 ise
+    yaz "Toplam 10'dan buyuktur."
+degilse
+    yaz "Toplam 10'dan kucuktur veya esittir."
+son
+
+dongu i = 1 den 3 e:
+    yaz i
+son
+
+bitir

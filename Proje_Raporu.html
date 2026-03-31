@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<style>
+    body {
+        font-family: 'Calibri', 'Arial', sans-serif;
+        color: #333333;
+        line-height: 1.6;
+        max-width: 800px;
+        margin: 40px auto;
+        padding: 0 20px;
+    }
+    h1.main-title {
+        text-align: center;
+        font-size: 24pt;
+        color: #000;
+        border-bottom: 2px solid #000;
+        padding-bottom: 10px;
+        margin-bottom: 40px;
+    }
+    h2.section-title {
+        font-size: 16pt;
+        color: #2F5496; /* Classic Word doc heading color */
+        border-bottom: 1px solid #CCC;
+        padding-bottom: 5px;
+        margin-top: 35px;
+    }
+    h3.subsection-title {
+        font-size: 13pt;
+        color: #333;
+        margin-top: 20px;
+        margin-bottom: 10px;
+    }
+    table {
+        width: 100%;
+        border-collapse: collapse;
+        margin-bottom: 20px;
+        font-size: 11pt;
+    }
+    th, td {
+        border: 1px solid #A6A6A6;
+        padding: 8px 12px;
+        text-align: left;
+    }
+    th {
+        background-color: #E2E2E2;
+        color: #000;
+        font-weight: bold;
+    }
+    .code-block {
+        background-color: #F8F9FA;
+        border: 1px solid #D0D7DE;
+        padding: 12px;
+        border-radius: 4px;
+        font-family: 'Consolas', 'Courier New', monospace;
+        font-size: 10pt;
+        white-space: pre-wrap;
+        margin-bottom: 15px;
+        color: #24292F;
+    }
+    p, li {
+        font-size: 11.5pt;
+        margin-bottom: 8px;
+    }
+    ul {
+        margin-top: 0;
+        padding-left: 25px;
+    }
+    .page-break { page-break-before: always; }
+</style>
+</head>
+<body>
+
+<h1 class="main-title">Türkçe Programlama Dili Tasarımı Proje Raporu</h1>
+
+<h2 class="section-title">1. Giriş ve Tasarım Felsefesi</h2>
+<p>TDIL, programlama öğrenmeyi Türkçe konuşan kullanıcılar için erişilebilir kılmak amacıyla tasarlanmış yerli bir programlama dilidir. Yabancı dil bilgisi gerektirmeksizin algoritma mantığını geliştirmeyi hedefleyen TDIL, sade ve tutarlı bir sözdizimi ile özgün bir çalışma ortamı sunar.</p>
+
+<h3 class="subsection-title">Temel Tasarım İlkeleri</h3>
+<ul>
+    <li><b>Türkçe Doğallık:</b> Kod, anadili Türkçe olan bir kişinin okuyabileceği kadar sade ve anlaşılır bir semantiğe sahiptir.</li>
+    <li><b>Düşük Giriş Bariyeri:</b> Karmaşık (C++ gibi) sözdizimi kuralları yerine basit, tutarlı bir yapı benimsenmiştir.</li>
+    <li><b>Bütünleşik Ortam (SUME IDE):</b> Kendi geliştirme aracı olan SUME IDE ile derlenme süreçleri kullanıcı deneyimini kolaylaştıracak hale getirilmiştir.</li>
+</ul>
+
+<h3 class="subsection-title">Hedef Kitle</h3>
+<table>
+    <tr><th>Grup</th><th>Açıklama</th></tr>
+    <tr><td>Öğrenciler</td><td>Programlamayı ilk defa ana dilinde öğrenmek isteyenler</td></tr>
+    <tr><td>Eğitimciler</td><td>Temel algoritma mantığını öğretmek için yerli yazılım arayanlar</td></tr>
+    <tr><td>Meraklılar</td><td>Kodlamaya İngilizce kaygısı olmadan Türkçe adım atmak isteyenler</td></tr>
+</table>
+
+<h3 class="subsection-title">Dilin Genel Özellikleri</h3>
+<table>
+    <tr><th>Özellik</th><th>Değer</th></tr>
+    <tr><td>Çalıştırma Modeli</td><td>Derlenen (Transpiler tabanlı)</td></tr>
+    <tr><td>Paradigma</td><td>Prosedürel / Yapısal</td></tr>
+    <tr><td>Nesne Yönelimi</td><td>Hayır (Şimdilik)</td></tr>
+    <tr><td>Tip Sistemi</td><td>Statik Tipli</td></tr>
+    <tr><td>Dosya Uzantısı</td><td>.tdil</td></tr>
+    <tr><td>Çalıştırma Motoru</td><td>tdilc.exe (C++ ile yazılmış çevirici derleyici)</td></tr>
+</table>
+
+<h2 class="section-title">2. Sözdizimi ve Dil Bilgisi</h2>
+
+<h3 class="subsection-title">2.1. Anahtar Kelimeler (Türkçe-İngilizce Karşılaştırma)</h3>
+<table>
+    <tr><th>TDIL (Türkçe)</th><th>Karşılık (İngilizce)</th><th>Açıklama</th></tr>
+    <tr><td>eger</td><td>if</td><td>Koşul ifadesi</td></tr>
+    <tr><td>degilse eger</td><td>else if</td><td>Alternatif koşullar durumu</td></tr>
+    <tr><td>degilse</td><td>else</td><td>Koşul dışı kalındığı durum</td></tr>
+    <tr><td>dongu</td><td>for</td><td>Döngü işlemleri başlangıcı</td></tr>
+    <tr><td>islem</td><td>function</td><td>Fonksiyon (Metot) tanımlama</td></tr>
+    <tr><td>dondur</td><td>return</td><td>Geriye değer döndürme</td></tr>
+    <tr><td>yaz</td><td>print / printf</td><td>Ekrana metin/değer yazdırma</td></tr>
+    <tr><td>son</td><td>}</td><td>Kapsam / Blok kapatma</td></tr>
+    <tr><td>bitir</td><td>EOF</td><td>Program bitiş direktifi</td></tr>
+    <tr><td>sayi</td><td>int</td><td>Tam sayı veri tipi</td></tr>
+    <tr><td>yazi</td><td>string</td><td>Metin veri tipi</td></tr>
+</table>
+
+<h3 class="subsection-title">2.2. Değişken Tanımlama Sözdizimi</h3>
+<p>TDIL'de değişkenler alışılagelmiş standartlara göre <i>(isim = değer)</i> mantığı ile çalışır ancak veri tipleri özelleştirilmiştir.</p>
+<div class="code-block">sayi hiz = 100
+yazi ad = "Sümeyye"
+sayi sayac = 0
+yazi mesaj = "Merhaba Dünya"</div>
+
+<h3 class="subsection-title">2.3. Operatörler</h3>
+<table>
+    <tr><th>Tür</th><th>Semboller</th></tr>
+    <tr><td>Aritmetik</td><td>+, -, *, /</td></tr>
+    <tr><td>Atama</td><td>=</td></tr>
+    <tr><td>Kapsam</td><td>( ) (Fonksiyon argümanları)</td></tr>
+</table>
+
+<h3 class="subsection-title">2.4. Temel Gramer (EBNF Benzeri)</h3>
+<div class="code-block">program = ifade* "bitir" ;
+ifade = atama | kosul | dongu | islem_tanimlama | yazdirma ;
+atama = tip isim ["=" deger] ;
+tip = "sayi" | "yazi" ;
+yazdirma = "yaz" ( text | sayi_degisken ) ;
+kosul = "eger" sart "ise" ifade* ["degilse eger" sart "ise" ifade*]* ["degilse" ifade*] "son" ;
+dongu = "dongu" degisken "=" baslangic "den" bitis "e:" ifade* "son" ;
+islem_tanimlama = "islem" ad "(" parametreler ")" ifade* "son" ;
+donus = "dondur" deger ;</div>
+
+<div class="page-break"></div>
+
+<h2 class="section-title">3. Derleyici / Yorumlayıcı Mimarisi</h2>
+<p>TDIL, C++ tabanlı bir Transpiler'dır. Yazılan betiği C diline çevirir ve GCC/MinGW üzerinden derleme işlemlerini arka planda halleder.</p>
+
+<h3 class="subsection-title">3.1. Çalıştırma Akışı</h3>
+<div class="code-block">1. Kullanıcı kodu yazılır (.tdil dosyası)
+2. tdilc.exe (Lexical & Syntax Analyzer RegExp ile başlar)
+3. Eşdeğer "ornek.c" çevirisi oluşturulur
+4. Arka planda C Derleyicisi projeyi makine koduna (ornek.exe) çevirir
+5. Çıktı Ekranda Gösterilir</div>
+
+<h3 class="subsection-title">3.2. Token Kategorileri (Lexical Regex)</h3>
+<table>
+    <tr><th>Token Tipi</th><th>Örnek</th><th>Pattern Özeti</th></tr>
+    <tr><td>Anahtar Kelime</td><td>eger, islem, dongu</td><td>^kelime \s+ (...)</td></tr>
+    <tr><td>String (Metin)</td><td>"Merhaba"</td><td>Çift tırnak (.*) yakalaması</td></tr>
+    <tr><td>Sayısal Veri</td><td>sayi x = 5</td><td>sayi\s+([a-zA-Z0-9_]*)...</td></tr>
+</table>
+
+<h3 class="subsection-title">3.3. Gerçek Zamanlı Sözdizimi Denetleyici (Linter)</h3>
+<p>Regex ile tek geçişli "Single-Pass Pattern Matching" mimarisi ile kod analizi yapılır. Yanlış kelimelerde veya eksik blok sonlarında hatanın satır ve sütun bilgisi Türkçe raporlanır.</p>
+
+<h3 class="subsection-title">3.4. Çalıştırma Desteği</h3>
+<table>
+    <tr><th>Dosya Uzantısı</th><th>Çalıştırma Komutu</th></tr>
+    <tr><td>.tdil</td><td>tdilc &lt;dosya.tdil&gt;</td></tr>
+    <tr><td>.c</td><td>(Arka plan çıktısı) gcc &lt;dosya.c&gt;</td></tr>
+</table>
+
+<h2 class="section-title">4. Standart Kütüphane ve Girdi/Çıktı</h2>
+
+<h3 class="subsection-title">4.1. Ekrana Yazdırma — yaz</h3>
+<div class="code-block">yaz "Merhaba Dunya"
+yaz (sayiDegiskeni)</div>
+
+<h3 class="subsection-title">4.2. Kullanıcıdan Veri Alma (oku)</h3>
+<div class="code-block">// (Sonraki sürümler için planlanmıştır)
+sayi yas = oku()</div>
+
+<h3 class="subsection-title">4.3. Mevcut Dahili Fonksiyonlar</h3>
+<table>
+    <tr><th>Fonksiyon</th><th>Açıklama</th></tr>
+    <tr><td>yaz</td><td>Ekrana metinsel çıktı veya sayısal sonuç yazdırmak.</td></tr>
+    <tr><td>Matematiksel İfadeler</td><td>Transpiler yapısı sayesinde standart operatörler (+, -, *, /) doğrudan dönüşüm ile çalışır.</td></tr>
+</table>
+
+<h2 class="section-title">5. Örnek Kod Uygulamaları</h2>
+
+<h3 class="subsection-title">5.1. Merhaba Dünya</h3>
+<div class="code-block">yazi msg = "Merhaba Dunya"
+yaz msg
+bitir</div>
+
+<h3 class="subsection-title">5.2. Değişken Atama ve Yazdırma</h3>
+<div class="code-block">sayi adim = 100
+yaz adim
+bitir</div>
+
+<h3 class="subsection-title">5.3. Koşul İfadesi (eger / degilse)</h3>
+<div class="code-block">sayi durum = 1
+eger durum ise
+  yaz "Basarili"
+degilse
+  yaz "Basarisiz"
+son
+bitir</div>
+
+<h3 class="subsection-title">5.4. For Döngüsü (dongu)</h3>
+<div class="code-block">sayi toplam = 0
+dongu j = 1 den 5 e:
+  toplam = toplam + j
+son
+yaz toplam
+bitir</div>
+
+<h3 class="subsection-title">5.5. Fonksiyon Tanımlama ve Çağırma (islem)</h3>
+<div class="code-block">islem ToplamDeger(sayi a, sayi b)
+  sayi sonuc = a + b
+  dondur sonuc
+son
+
+sayi deger = ToplamDeger(10, 20)
+yaz deger
+bitir</div>
+
+<div class="page-break"></div>
+
+<h2 class="section-title">6. Geliştirme Ortamı — SUME IDE</h2>
+
+<h3 class="subsection-title">6.1. Mimari Özet</h3>
+<table>
+    <tr><th>Katman</th><th>Teknoloji</th></tr>
+    <tr><td>Masaüstü Grafik Çerçeve (GUI)</td><td>C++ wxWidgets Kütüphanesi</td></tr>
+    <tr><td>Derleyici (Backend)</td><td>tdilc.exe (Özgün kaynak çevirici)</td></tr>
+    <tr><td>İşletim Arayüzü</td><td>Sistem Prosesleri (Subprocess Execute)</td></tr>
+</table>
+
+<h3 class="subsection-title">6.2. Editör Özellikleri</h3>
+<table>
+    <tr><th>Özellik</th><th>Açıklama</th></tr>
+    <tr><td>Senkronize Derleme</td><td>.tdil dosyasından anında .c çıktısı üretimi işlemini otomatik yapar.</td></tr>
+    <tr><td>Dahili Konsol</td><td>Hata ve başarı çıktılarını direkt arayüzden okuma imkanı sunar.</td></tr>
+</table>
+
+<h2 class="section-title">7. Hata Yönetimi</h2>
+
+<h3 class="subsection-title">7.1. Terminal / Çıktı Ekranı Örnekleri</h3>
+<div class="code-block">src/ornek.tdil:12:1: error: dosya bitir komutu olmadan bitti.
+src/ornek.tdil:5:1: error: bilinmeyen komut: xyz
+src/ornek.tdil:6:1: error: islem icinde islem tanimlanamaz.</div>
+
+<h3 class="subsection-title">7.2. Çalıştırma Durumları</h3>
+<table>
+    <tr><th>Durum</th><th>Sistem Mesajı</th></tr>
+    <tr><td>Başarılı (OK)</td><td>OK: c:\Users\..\compiler\test.c</td></tr>
+    <tr><td>Hata (Error)</td><td>(Dosya Yolu):(Satir):(Sutun) error: ...</td></tr>
+    <tr><td>Eksik Parametre</td><td>tdilc: usage: tdilc &lt;file.tdil&gt;</td></tr>
+</table>
+<p>Tüm hatalar, kodlamaya yeni başlayanlara uygun olarak tamamen yerelleştirilmiştir (Türkçe). Kullanıcıları direkt sorunun olduğu satır numarasına yönlendirir.</p>
+
+</body>
+</html>

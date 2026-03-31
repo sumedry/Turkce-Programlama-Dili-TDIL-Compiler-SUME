@@ -1,0 +1,15 @@
+sayi puan = 85
+
+yaz "Sinav Puaniniz:"
+yaz puan
+
+eger puan > 90 ise
+    yaz "Harika, AA aldiniz!"
+degilse eger puan > 75 ise
+    yaz "Guzel, BB aldiniz."
+degilse
+    yaz "Maalesef Kaldiniz."
+son
+yaz "selini çok seviyom"
+
+bitir

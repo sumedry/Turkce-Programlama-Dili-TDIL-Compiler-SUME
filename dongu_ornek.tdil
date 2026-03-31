@@ -1,0 +1,11 @@
+sayi sayac = 1
+
+yaz "--- Dongu Basliyor ---"
+
+dongu i = 1 den 5 e:
+    yaz "Dongu adimi:"
+    yaz i
+son
+
+yaz "--- Dongu Bitti ---"
+bitir
